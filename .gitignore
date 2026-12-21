@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+data/*.db
+data/*.db-*
+data/images/
+data/probe-report.json

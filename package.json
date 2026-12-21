@@ -1,0 +1,17 @@
+{
+  "name": "kroger-walk",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "find-store": "node --env-file=.env server/scripts/find-store.ts",
+    "probe": "node --env-file=.env server/scripts/probe-aisles.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "jobId": "afa6a815-570f-4086-8e5f-a056d5508e81",
+  "sessionId": "23ab3979-630d-444e-9e3b-3a0512860c9a",
+  "scopeKey": "2b1364798876111c06a5c7845696c03f84a84b0716c616fcde50a11cebcfd4ea",
+  "revision": 76,
+  "createdAt": "2026-12-21T15:05:05.190Z",
+  "updatedAt": "2026-12-21T15:05:41.593Z",
+  "producerGraceExpiresAt": "2026-12-21T15:05:35.194Z",
+  "bestEffortDeadlineAt": "2026-12-21T15:06:28.194Z",
+  "producers": {
+    "core": {
+      "state": "sealed",
+      "intentKey": "340822d247ccc593af33cc90bbf9a3a61687689002168d581fe16f5f068ca56f",
+      "payloadDigest": "340822d247ccc593af33cc90bbf9a3a61687689002168d581fe16f5f068ca56f",
+      "sealedAt": "2026-12-21T15:05:36.806Z",
+      "sealedBy": "recovery"
+    },
+    "wiki": {
+      "state": "no-op",
+      "sealedAt": "2026-12-21T15:05:05.205Z",
+      "sealedBy": "wiki-producer"
+    }
+  },
+  "actions": {
+    "foreground-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "5a18435b242b6331554d087f2bc7982350a57d90f2001eedbea8ae2b8690e7dd",
+      "payload": {
+        "transcriptPath": "/home/jeff/.claude/projects/-home-jeff-Projects-kroger-walk/23ab3979-630d-444e-9e3b-3a0512860c9a.jsonl",
+        "cwd": "/home/jeff/Projects/kroger-walk",
+        "reason": "other",
+        "input": {
+          "session_id": "23ab3979-630d-444e-9e3b-3a0512860c9a",
+          "transcript_path": "/home/jeff/.claude/projects/-home-jeff-Projects-kroger-walk/23ab3979-630d-444e-9e3b-3a0512860c9a.jsonl",
+          "cwd": "/home/jeff/Projects/kroger-walk",
+          "scratchpad_dir": "/tmp/claude-1000/s/514185306883/scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "23ab3979-630d-444e-9e3b-3a0512860c9a",
+          "ended_at": "2026-12-21T15:05:36.509Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 9000,
+      "claimedAt": "2026-12-21T15:05:35.564Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "614aa82f-57f0-4af8-b292-1b829338fbee",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-21T15:05:45.281Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-21T15:05:36.784Z"
+    },
+    "wiki-capture": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 0,
+      "idempotencyKey": "68a1b8d09fa5ef7bb7e5bfc5b6d56197f015c32f86eab541ee650145b0ac6a46",
+      "payload": {
+        "transcriptPath": "/home/jeff/.claude/projects/-home-jeff-Projects-kroger-walk/23ab3979-630d-444e-9e3b-3a0512860c9a.jsonl",
+        "cwd": "/home/jeff/Projects/kroger-walk",
+        "reason": "other",
+        "input": {
+          "session_id": "23ab3979-630d-444e-9e3b-3a0512860c9a",
+          "transcript_path": "/home/jeff/.claude/projects/-home-jeff-Projects-kroger-walk/23ab3979-630d-444e-9e3b-3a0512860c9a.jsonl",
+          "cwd": "/home/jeff/Projects/kroger-walk",
+          "scratchpad_dir": "/tmp/claude-1000/s/514185306883/scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {}
+      },
+      "budgetMs": 9000,
+      "completedAt": "2026-12-21T15:05:05.205Z"
+    },
+    "team-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "8181100ff2e31c38a3a5af3e1456c6e0f4c0503adee05415e8431db8cf1e62af",
+      "payload": {
+        "transcriptPath": "/home/jeff/.claude/projects/-home-jeff-Projects-kroger-walk/23ab3979-630d-444e-9e3b-3a0512860c9a.jsonl",
+        "cwd": "/home/jeff/Projects/kroger-walk",
+        "reason": "other",
+        "input": {
+          "session_id": "23ab3979-630d-444e-9e3b-3a0512860c9a",
+          "transcript_path": "/home/jeff/.claude/projects/-home-jeff-Projects-kroger-walk/23ab3979-630d-444e-9e3b-3a0512860c9a.jsonl",
+          "cwd": "/home/jeff/Projects/kroger-walk",
+          "scratchpad_dir": "/tmp/claude-1000/s/514185306883/scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "23ab3979-630d-444e-9e3b-3a0512860c9a",
+          "ended_at": "2026-12-21T15:05:36.509Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 9000,
+      "claimedAt": "2026-12-21T15:05:36.840Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "e5c8c0ff-1229-4036-9c91-ba89c15533cb",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-21T15:05:45.281Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-21T15:05:37.339Z"
+    },
+    "python-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "94780cc05ff5d0f3f7c4f0d89df65c645581544f7d8d979131057fc1b8dc03c2",
+      "payload": {
+        "transcriptPath": "/home/jeff/.claude/projects/-home-jeff-Projects-kroger-walk/23ab3979-630d-444e-9e3b-3a0512860c9a.jsonl",
+        "cwd": "/home/jeff/Projects/kroger-walk",
+        "reason": "other",
+        "input": {
+          "session_id": "23ab3979-630d-444e-9e3b-3a0512860c9a",
+          "transcript_path": "/home/jeff/.claude/projects/-home-jeff-Projects-kroger-walk/23ab3979-630d-444e-9e3b-3a0512860c9a.jsonl",
+          "cwd": "/home/jeff/Projects/kroger-walk",
+          "scratchpad_dir": "/tmp/claude-1000/s/514185306883/scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "23ab3979-630d-444e-9e3b-3a0512860c9a",
+          "ended_at": "2026-12-21T15:05:36.509Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 9000,
+      "claimedAt": "2026-12-21T15:05:37.393Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "cabd67ad-f050-4f20-8980-848d72602db4",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-21T15:05:45.281Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-21T15:05:37.876Z"
+    },
+    "reply-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "9930133ed645eec2d9054e955bba7e2e64feec0067a7a655c547fdd1220c2f3d",
+      "payload": {
+        "transcriptPath": "/home/jeff/.claude/projects/-home-jeff-Projects-kroger-walk/23ab3979-630d-444e-9e3b-3a0512860c9a.jsonl",
+        "cwd": "/home/jeff/Projects/kroger-walk",
+        "reason": "other",
+        "input": {
+          "session_id": "23ab3979-630d-444e-9e3b-3a0512860c9a",
+          "transcript_path": "/home/jeff/.claude/projects/-home-jeff-Projects-kroger-walk/23ab3979-630d-444e-9e3b-3a0512860c9a.jsonl",
+          "cwd": "/home/jeff/Projects/kroger-walk",
+          "scratchpad_dir": "/tmp/claude-1000/s/514185306883/scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {}
+      },
+      "budgetMs": 9000,
+      "claimedAt": "2026-12-21T15:05:37.952Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "7cfe5634-57b7-4079-8387-f06ba21bea2c",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-21T15:05:45.281Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-21T15:05:39.111Z"
+    },
+    "callback": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "7f4ac02a1102fc7f53360fdecb076899a0f2fc0927a662e87bb708118fa02e27",
+      "payload": {
+        "transcriptPath": "/home/jeff/.claude/projects/-home-jeff-Projects-kroger-walk/23ab3979-630d-444e-9e3b-3a0512860c9a.jsonl",
+        "cwd": "/home/jeff/Projects/kroger-walk",
+        "reason": "other",
+        "input": {
+          "session_id": "23ab3979-630d-444e-9e3b-3a0512860c9a",
+          "transcript_path": "/home/jeff/.claude/projects/-home-jeff-Projects-kroger-walk/23ab3979-630d-444e-9e3b-3a0512860c9a.jsonl",
+          "cwd": "/home/jeff/Projects/kroger-walk",
+          "scratchpad_dir": "/tmp/claude-1000/s/514185306883/scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "23ab3979-630d-444e-9e3b-3a0512860c9a",
+          "ended_at": "2026-12-21T15:05:36.509Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 2000,
+      "claimedAt": "2026-12-21T15:05:39.169Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "cc96ef7c-6e4b-4011-a061-6b6406e24dc6",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-21T15:05:45.281Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-21T15:05:39.664Z"
+    },
+    "notification": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "f946bac2bf39fbb179983c8733c46ae5328109f9bca56afef2905e8fafda81eb",
+      "payload": {
+        "transcriptPath": "/home/jeff/.claude/projects/-home-jeff-Projects-kroger-walk/23ab3979-630d-444e-9e3b-3a0512860c9a.jsonl",
+        "cwd": "/home/jeff/Projects/kroger-walk",
+        "reason": "other",
+        "input": {
+          "session_id": "23ab3979-630d-444e-9e3b-3a0512860c9a",
+          "transcript_path": "/home/jeff/.claude/projects/-home-jeff-Projects-kroger-walk/23ab3979-630d-444e-9e3b-3a0512860c9a.jsonl",
+          "cwd": "/home/jeff/Projects/kroger-walk",
+          "scratchpad_dir": "/tmp/claude-1000/s/514185306883/scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "23ab3979-630d-444e-9e3b-3a0512860c9a",
+          "ended_at": "2026-12-21T15:05:36.509Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 2000,
+      "claimedAt": "2026-12-21T15:05:39.746Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "bc3cb012-6e44-4171-88d3-4778fa4e0812",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-21T15:05:45.281Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-21T15:05:40.211Z"
+    },
+    "openclaw": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "efe1f6d21e3d0b04415ded4de4107a01e0f5500d262896e0abd6d990e26af8cb",
+      "payload": {
+        "transcriptPath": "/home/jeff/.claude/projects/-home-jeff-Projects-kroger-walk/23ab3979-630d-444e-9e3b-3a0512860c9a.jsonl",
+        "cwd": "/home/jeff/Projects/kroger-walk",
+        "reason": "other",
+        "input": {
+          "session_id": "23ab3979-630d-444e-9e3b-3a0512860c9a",
+          "transcript_path": "/home/jeff/.claude/projects/-home-jeff-Projects-kroger-walk/23ab3979-630d-444e-9e3b-3a0512860c9a.jsonl",
+          "cwd": "/home/jeff/Projects/kroger-walk",
+          "scratchpad_dir": "/tmp/claude-1000/s/514185306883/scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "23ab3979-630d-444e-9e3b-3a0512860c9a",
+          "ended_at": "2026-12-21T15:05:36.509Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 2000,
+      "claimedAt": "2026-12-21T15:05:40.260Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "0aa4e27e-5631-4123-a198-adaa31017ca6",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-21T15:05:45.281Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-21T15:05:40.943Z"
+    },
+    "spawn-next": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "26a1bf276804cb7f2c3c08702c1965e037677bae092a4a84bc997760d1d030b4",
+      "payload": {
+        "transcriptPath": "/home/jeff/.claude/projects/-home-jeff-Projects-kroger-walk/23ab3979-630d-444e-9e3b-3a0512860c9a.jsonl",
+        "cwd": "/home/jeff/Projects/kroger-walk",
+        "reason": "other",
+        "input": {
+          "session_id": "23ab3979-630d-444e-9e3b-3a0512860c9a",
+          "transcript_path": "/home/jeff/.claude/projects/-home-jeff-Projects-kroger-walk/23ab3979-630d-444e-9e3b-3a0512860c9a.jsonl",
+          "cwd": "/home/jeff/Projects/kroger-walk",
+          "scratchpad_dir": "/tmp/claude-1000/s/514185306883/scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {}
+      },
+      "budgetMs": 2000,
+      "claimedAt": "2026-12-21T15:05:41.020Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "d6765721-164e-42b7-878b-54ac0cbe905d",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-21T15:05:45.281Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-21T15:05:41.490Z"
+    }
+  },
+  "owner": null,
+  "phase": "complete",
+  "recoverableFailure": {
+    "reason": "actions-settled",
+    "releasedAt": "2026-12-21T15:05:41.548Z",
+    "ownerNonce": "37fec855-7a3e-498b-af37-388c07c7ca96"
+  },
+  "completion": {
+    "completedAt": "2026-12-21T15:05:41.548Z",
+    "terminalDigest": "0ba5a710b55662e2447f2a895dec6170e73937cc1ac12f5f71009e9553213720",
+    "terminalRevision": 75
+  }
+}
